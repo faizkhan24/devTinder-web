@@ -1,0 +1,35 @@
+/* LIGHT MODE VARIABLES  */
+:root {
+  --primary-red: #FF4E50; /* Fiery red */
+  --primary-orange: #FF7B42; /* Gradient orange */
+  --primary-gradient: linear-gradient(90deg, #FF7B42, #FF4E50);
+
+  --text-color: #1B1B1D; /* Dark gray for readability */
+  --muted-gray: #5A5A60; /* Slightly darker for better visibility */
+
+  --background: #FFF8F6; /* Light, warm background */
+  --card-background: #FFFFFF; /* White card background */
+  --border-color: #E8E8E8; /* Soft border */
+
+  --success: #2ECC71; /* Positive actions */
+  --info: #4E89FF; /* Info highlight */
+  --warning: #F4B740; /* Warning */
+}
+
+/* DARK MODE VARIABLES */
+.dark {
+  --primary-red: #FF5A5F; /* Logo red */
+  --primary-orange: #FF914D; /* Warmer orange for depth */
+  --primary-gradient: linear-gradient(90deg, #FF914D, #FF5A5F);
+
+  --text-color: #F5F5F5; /* Primary text */
+  --muted-gray: #A0A3A8; /* Slightly darker for readability in dark mode */
+
+  --background: #0D0D0D; /* Dark page */
+  --card-background: #1F1F1F; /* Slightly lighter than background */
+  --border-color: #2F2F2F; /* Soft border */
+
+  --success: #27AE60;
+  --info: #4F9DFF;
+  --warning: #F4D03F;
+}
